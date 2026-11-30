@@ -7,5 +7,4 @@ My name is Martina Faccio and I'm a COM student (class of 2028) at Università d
 * **My Refactoring Project:** [essays/martinafaccio](https://github.com/ale66/learn-web-playground-2026-27/essays/martinafaccio) — My personal refactoring project inside the class playground.
 
 ## Campus & Surroundings
-<img src="assets/images//Users/martina/Downloads/viaconservatorio.jpg
-.jpg" alt="Conservatorio campus surroundings" width="600">
+<img src="assets/images/viaconservatorio.jpg" alt="Conservatorio campus surroundings" width="600">
