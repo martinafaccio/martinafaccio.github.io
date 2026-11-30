@@ -4,9 +4,9 @@
 
 I'm a Master student in **Corporate Communication** (class of 2028) at the University of Milan. 
 
-I've always been passionated about digital communication, especially digital journalism. I like how everything nowdays it's online. But what I like the most is studying to understand how those systems, such as digital platforms, work.
+I've always been passionate about digital communication, especially digital journalism. I like how everything nowadays is online, and what I enjoy most is studying how those systems -such as digital platforms- actually work.
 
-I'm currently learning how to develop web pages. In this page, you'll have some links which bring you to my class' program. 
+I'm currently learning how to develop web pages. On this page, you'll find links to my class projects and course resources.
 
 ### My Web Communication Projects
 
